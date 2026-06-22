@@ -5,7 +5,7 @@ import MOU_1 from "../Images/MOU_1_urkgo8.webp";
 import Licence from "../Images/license_beaxfv.webp";
 import AK from "../Images/Ak14.jpg";
 import MyPic from "../Images/My-Pic.jpg";
-import Person3 from "../Images/Person3.jpg";
+import Person3 from "../Images/Person3.jpeg";
 const About = () => {
   return (
     <div className="relative mt-[130px]">
@@ -146,9 +146,9 @@ const About = () => {
               className="w-[230px] h-[260px] rounded-lg mb-4"
             />
             <div className="text-center">
-              <h3 className="text-xl font-bold mb-2">Naveed Ahmed</h3>
-              <p className="text-gray-700 mb-2">FCA</p>
-              <p className="text-gray-500">Financial analyst</p>
+              <h3 className="text-xl font-bold mb-2">Amir Naseem Anwar</h3>
+              <p className="text-gray-700 mb-2">Software Engineer</p>
+              <p className="text-gray-500">BSE. (PK)</p>
             </div>
           </div>
         </div>
